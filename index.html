@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ta-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Innaiku Oru Step</title>
+<meta name="claude:search" content="A daily task checklist in Tanglish for beating laziness. Tick off small freelancing, editing, social media and coding tasks, add your own, start a 5 minute timer and keep a day streak.">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap");
+:root{--bg:#eef4f1;--card:#fff;--ink:#14302b;--mute:#5b746e;--go:#0f7a63;--on:#fff;--line:#cddcd6;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1e1b;--card:#182c28;--ink:#e6f2ee;--mute:#9ab5ae;--go:#4fd1b0;--on:#08201a;--line:#2b453f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1e1b;--card:#182c28;--ink:#e6f2ee;--mute:#9ab5ae;--go:#4fd1b0;--on:#08201a;--line:#2b453f;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:30rem;margin:auto;padding:20px 16px}
+h1{margin:0;font-size:1.8rem}
+p{color:var(--mute);margin:4px 0 14px}
+progress{width:100%;height:14px;accent-color:var(--go)}
+ul{list-style:none;padding:0}
+li{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:8px}
+li label{flex:1;display:flex;gap:10px;align-items:center;min-width:0;overflow-wrap:anywhere}
+input[type=checkbox]{width:24px;height:24px;flex:none;accent-color:var(--go)}
+li.done span{text-decoration:line-through;color:var(--mute)}
+button,input[type=text]{font:inherit;border-radius:10px;border:1px solid var(--line);padding:10px 12px;background:var(--card);color:var(--ink)}
+.go{background:var(--go);color:var(--on);border:0;font-weight:600}
+form{display:flex;gap:8px}
+form input{flex:1;min-width:0}
+#chat div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;margin-bottom:8px;white-space:pre-wrap;overflow-wrap:anywhere}#chat .me{margin-left:40px}
+#timer{width:100%;margin-top:14px}
+
+:root{--bg:#f3f1ff;--card:#fff;--ink:#1d1640;--mute:#675f8c;--go:#5b3df5;--on:#fff;--line:#ded9fa}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#120e26;--card:#1f1940;--ink:#f1eeff;--mute:#aaa3d1;--go:#a996ff;--on:#160f33;--line:#352c66}}
+:root[data-theme="dark"]{--bg:#120e26;--card:#1f1940;--ink:#f1eeff;--mute:#aaa3d1;--go:#a996ff;--on:#160f33;--line:#352c66}
+body{font-family:"Baloo 2",system-ui,sans-serif}
+header{background:linear-gradient(135deg,#5b3df5,#c0348f);color:#fff;border-radius:28px;padding:22px 20px;box-shadow:0 14px 30px -14px #5b3df5}
+header h1{font-size:2rem;font-weight:800;line-height:1.2}
+header p{color:#fff;margin:6px 0}
+header progress{appearance:none;border:0;height:16px;border-radius:9px;overflow:hidden;background:#ffffff40;display:block}
+header progress::-webkit-progress-bar{background:#ffffff40}
+header progress::-webkit-progress-value{background:#ffd84d;border-radius:9px;transition:width .4s}
+header progress::-moz-progress-bar{background:#ffd84d}
+li{border-radius:18px;padding:14px;font-weight:500}
+li.done{opacity:.65}
+li input[type=checkbox]{width:28px;height:28px}
+li button{border:0;background:none;color:var(--mute)}
+button,input[type=text]{border-radius:16px}
+button{cursor:pointer}button:active{transform:scale(.97)}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+#timer{padding:16px;font-size:1.1rem}
+#ai{margin-top:24px;background:var(--card);border:2px solid var(--go);border-radius:24px;padding:16px}
+#ai h2{margin:0}
+#chat div{background:var(--bg)}
+#chat .me{background:var(--go);color:var(--on)}
+
+:root,:root[data-theme]{--bg:#090d19;--card:#111a2e;--ink:#f2f5ff;--mute:#a3aec7;--go:#4f8cff;--on:#06122b;--line:#25304a;color-scheme:dark}
+body{font-family:system-ui,sans-serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:18px 20px;z-index:2}
+nav b{font-size:1.35rem;letter-spacing:.06em}nav b i{font-style:normal;color:var(--go)}
+nav a{color:var(--mute);text-decoration:none;margin-left:16px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:3}
+header{background:none;box-shadow:none;padding:16px 0;border-radius:0}
+.kick{color:#7cc4ff;letter-spacing:.2em;font-weight:700;font-size:.85rem}
+header h1{font-size:2.5rem;color:var(--ink)}
+header p{color:var(--mute)}
+header progress,header progress::-webkit-progress-bar{background:var(--line)}
+header progress::-webkit-progress-value{background:var(--go)}
+header progress::-moz-progress-bar{background:var(--go)}
+li,#ai{background:linear-gradient(135deg,#121d33,#0d1424);border:1px solid var(--line);border-radius:22px}
+li{padding:20px 18px}
+ul,#ai{scroll-margin-top:90px}
+</style>
+</head>
+<body>
+<nav><b>MAXZ<i>.</i>STUDIO</b><span><a href="#list">Tasks</a></span></nav>
+<main>
+<header>
+<p class="kick">WHAT I DO TODAY</p>
+<h1>Daily tasks</h1>
+<p id="status"></p>
+<p id="pts"></p>
+<progress id="bar" max="1" value="0" aria-label="Innaiku progress"></progress>
+</header>
+<ul id="list"></ul>
+<form id="form"><input type="text" id="new" placeholder="Pudhu task ezhuthu" aria-label="Pudhu task" maxlength="80"><button class="go">Add</button></form>
+<button id="timer" class="go">Lazy ah? 5 nimisham mattum start pannu</button>
+<section id="ai" hidden>
+<h2>Sub AI 🤖</h2>
+<p>Task, freelancing, editing, coding pathi kelu.</p>
+<div id="chat" aria-live="polite"></div>
+<form id="ask"><input type="text" id="q" placeholder="Unga kelvi" aria-label="Sub AI kitta kelu" maxlength="500"><button class="go" id="send">Kelu</button></form>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const day=(o=0)=>{const d=new Date();d.setDate(d.getDate()+o);return d.toDateString()};
+let s={tasks:["Freelance: 1 job-ku apply pannu","Editing: 15 nimisham practice","Social media: 1 post podu","Coding: 1 chinna problem solve pannu"].map(t=>({t,d:false})),day:day(),streak:0,last:""};
+try{s=JSON.parse(localStorage.getItem("step"))||s}catch(e){}
+function save(){try{localStorage.setItem("step",JSON.stringify(s))}catch(e){}}
+function roll(){if(s.day!==day()){s.tasks.forEach(x=>x.d=false);s.day=day();save()}}
+function draw(){
+roll();
+const n=s.tasks.length,c=s.tasks.filter(x=>x.d).length;
+if(n&&c===n&&s.last!==day()){s.streak=s.last===day(-1)?s.streak+1:1;s.last=day();save()}
+const streak=(s.last===day()||s.last===day(-1))?s.streak:0;
+$("pts").textContent="⭐ "+(s.points||0)+" points, level "+(Math.floor((s.points||0)/100)+1);
+$("bar").value=n?c/n:0;
+$("status").textContent=(n&&c===n?"Semma da! Ellam mudinjidhu. ":c+"/"+n+" mudinjidhu. ")+"🔥 "+streak+" naal streak";
+$("list").replaceChildren(...s.tasks.map((x,i)=>{
+const li=document.createElement("li"),l=document.createElement("label"),k=document.createElement("input"),t=document.createElement("span"),r=document.createElement("button");
+li.className=x.d?"done":"";k.type="checkbox";k.checked=x.d;t.textContent=x.t;
+k.onchange=()=>{roll();x.d=k.checked;s.points=Math.max(0,(s.points||0)+(x.d?10:-10));save();draw()};
+r.textContent="✕";r.setAttribute("aria-label","Delete: "+x.t);
+r.onclick=()=>{s.tasks.splice(i,1);save();draw()};
+l.append(k,t);li.append(l,r);return li}));
+}
+$("form").onsubmit=e=>{e.preventDefault();const t=$("new").value.trim();if(t){s.tasks.push({t,d:false});$("new").value="";save();draw()}};
+let end=0,id;
+$("timer").onclick=()=>{
+const b=$("timer");clearInterval(id);
+if(end){end=0;b.textContent="Lazy ah? 5 nimisham mattum start pannu";return}
+end=Date.now()+300000;
+const tick=()=>{const l=Math.max(0,Math.round((end-Date.now())/1000));
+b.textContent=l?Math.floor(l/60)+":"+String(l%60).padStart(2,"0")+" (stop panna thodu)":"5 nimisham mudinjidhu! 🎉";
+if(!l){clearInterval(id);end=0}};
+tick();id=setInterval(tick,500)};
+document.addEventListener("visibilitychange",draw);
+draw();
+const hist=[];
+const bubble=(t,c="")=>{const d=document.createElement("div");d.className=c;d.textContent=t;$("chat").append(d);return d};
+(async()=>{
+const sample=window.claude?await window.claude.use("sample"):null;
+if(!sample)return;
+$("ai").hidden=false;
+$("ask").onsubmit=async e=>{
+e.preventDefault();
+const q=$("q").value.trim();if(!q||$("send").disabled)return;
+$("q").value="";$("send").disabled=true;bubble(q,"me");
+const out=bubble("Yosikkiren...");
+const info="You are Sub AI inside a daily task app. Reply briefly in Tanglish (Tamil in English letters), friendly, with one small next step. Today's tasks: "+s.tasks.map(x=>x.t+(x.d?" (done)":"")).join("; ");
+const msgs=[{role:"user",content:info},{role:"assistant",content:"Seri."},...hist.slice(-8),{role:"user",content:q}];
+try{const a=await sample(msgs,{cache:false,onText:({text})=>out.textContent=text});
+out.textContent=a.text;hist.push({role:"user",content:q},{role:"assistant",content:a.text})}
+catch(err){out.textContent=err.code==="rate_limited"?"Konjam neram kazhichu try pannu.":"Badhil varala. Marubadiyum try pannu."}
+$("send").disabled=false};
+})();
+</script>
+</body>
+</html>
